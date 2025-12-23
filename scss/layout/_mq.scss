@@ -1,0 +1,126 @@
+/* MÓVIL – HASTA 768px */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .Header {
+    height: 4rem;
+    padding: 0 1rem;
+  }
+
+  .Logo {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .NavMenu {
+    ul {
+      gap: 0;
+
+      li {
+        a {
+          font-size: 10px;
+          padding: 0.5rem;
+        }
+      }
+    }
+  }
+
+  /* ASIDE */
+  .InfoAside {
+    h1 {
+      font-size: 2rem;
+      padding: 2rem 0;
+    }
+  }
+
+  .InfoItem {
+    font-size: 1rem;
+  }
+
+  /* FONDO PRINCIPAL */
+  .FondoPrincipal {
+    background-position: center;
+    background-size: cover;
+  }
+
+  /* MAIN */
+  .TituloPrincipal {
+    font-size: 1.8rem;
+    margin-top: 1rem;
+  }
+
+  /* GALERÍA */
+  .GaleriaTrabajos {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .TrabajoImg {
+    height: 220px;
+  }
+
+  .BtnTurno {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  /* FOOTER */
+  .FooterLogo {
+    width: 4rem;
+  }
+}
+
+
+/* Nosotros / Contacto - Responsive */
+@media (max-width: 768px) {
+
+  .ContactoBackground {
+    padding: 4rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .enviado {
+    h1 {
+      font-size: 3rem;
+      padding: 1.5rem 0 0;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      padding: 0.5rem 0 1rem;
+      text-align: center;
+    }
+
+    p {
+      font-size: 1rem;
+      padding: 0 1rem 2rem;
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+
+  .ContactoBackground {
+    padding: 3rem 1rem;
+  }
+
+  .enviado {
+    h1 {
+      font-size: 2.4rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+    }
+
+    p {
+      font-size: 0.95rem;
+    }
+  }
+}

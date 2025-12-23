@@ -1,0 +1,56 @@
+/* ASIDE */
+
+.InfoAside {
+  padding: 2rem 0;
+  color: white;
+  text-align: center;
+
+  h1 {
+    font-size: 9rem;
+    padding: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: rgb(47, 238, 111);
+  }
+}
+
+.InfoItem {
+  font-size: 1.3rem;
+  margin: 0.5rem 0;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular',
+               'Lucida Grande', 'Lucida Sans Unicode',
+               Geneva, Verdana, sans-serif;
+}
+
+/* MENSAJE ENVIADO */
+
+.enviado {
+  h1 {
+    font-size: 6rem;
+    padding: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: rgb(47, 238, 111);
+  }
+
+  h2 {
+    font-size: 2rem;
+    padding: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: antiquewhite;
+  }
+
+  p {
+    font-size: 1rem;
+    padding-left: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: rgba(250, 235, 215, 0.685);
+  }
+}
+
+/* FONDO */
+
+.FondoPrincipal {
+  background-image: url("../img/Fondo-main.png");
+  background-size: cover;
+  background-position: center;
+  padding-bottom: 2rem;
+}

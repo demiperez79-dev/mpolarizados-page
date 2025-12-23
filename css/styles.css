@@ -1,0 +1,354 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+  scroll-behavior: smooth;
+}
+
+
+ul { list-style: none; }
+
+/* HEADER */
+
+.Header {
+  width: 100%;
+  height: 4.5rem;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  top: 0;
+  left: 0;
+}
+
+.Logo {
+  width: 8rem;
+  height: 8rem;
+  object-fit: contain;
+}
+
+.NavMenu {
+  ul {
+    display: flex;
+    gap: 10px;
+  }
+}
+
+.NavMenu ul li a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 1rem;
+  color: #2d2a32;
+}
+
+/* ASIDE */
+
+.InfoAside {
+  padding: 2rem 0;
+  color: white;
+  text-align: center;
+
+  h1 {
+    font-size: 9rem;
+    padding: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: rgb(47, 238, 111);
+  }
+}
+
+.InfoItem {
+  font-size: 1.3rem;
+  margin: 0.5rem 0;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular',
+               'Lucida Grande', 'Lucida Sans Unicode',
+               Geneva, Verdana, sans-serif;
+}
+
+/* MENSAJE ENVIADO */
+
+.enviado {
+  h1 {
+    font-size: 6rem;
+    padding: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: rgb(47, 238, 111);
+  }
+
+  h2 {
+    font-size: 2rem;
+    padding: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: antiquewhite;
+  }
+
+  p {
+    font-size: 1rem;
+    padding-left: 5rem;
+    font-family: "Science Gothic", sans-serif;
+    color: rgba(250, 235, 215, 0.685);
+  }
+}
+
+/* FONDO */
+
+.FondoPrincipal {
+  background-image: url("../img/Fondo-main.png");
+  background-size: cover;
+  background-position: center;
+  padding-bottom: 2rem;
+}
+
+/* MAIN PRINCIPAL */
+
+.ContenidoPrincipal {
+  text-align: center;
+}
+
+.TituloPrincipal {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: rgb(47, 238, 111);
+}
+
+/* GALERÍA */
+
+.GaleriaTrabajos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
+  gap: 1rem;
+
+  h3 {
+    font-size: 2rem;
+    color: rgb(47, 238, 111);
+    font-family: "Science Gothic", sans-serif;
+  }
+
+  h4 {
+    font-size: 1rem;
+    color: antiquewhite;
+  }
+}
+
+.TrabajoCard {
+  width: 100%;
+  max-width: 25rem;
+}
+
+.TrabajoImg {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.BtnTurno {
+  background: rgb(106, 238, 79);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+.Footer {
+  background: rgb(255, 255, 255);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+
+  p {
+    color: #2d2a32;
+    font-family: "Science Gothic", sans-serif;
+  }
+
+  h2 {
+    color: #2d2a32;
+    font-family: "Science Gothic", sans-serif;
+  }
+}
+
+.FooterLogo {
+  width: 6rem;
+  color: antiquewhite;
+}
+
+.FooterMenu {
+  ul {
+    a {
+      color: #2d2a32;
+      font-family: "Science Gothic", sans-serif;
+    }
+  }
+}
+
+/* FORMULARIO */
+form {
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  input {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  button {
+    padding: 10px;
+    border: none;
+    background: #000;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+
+    a {
+      color: #fff;
+    }
+  }
+}
+
+.ContactoBackground {
+  background-image: url("../img/Fondo-main - copia.png");
+  max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  padding: 20rem;
+}
+
+/* MÓVIL – HASTA 768px */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .Header {
+    height: 4rem;
+    padding: 0 1rem;
+  }
+
+  .Logo {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .NavMenu {
+    ul {
+      gap: 0;
+
+      li {
+        a {
+          font-size: 10px;
+          padding: 0.5rem;
+        }
+      }
+    }
+  }
+
+  /* ASIDE */
+  .InfoAside {
+    h1 {
+      font-size: 2rem;
+      padding: 2rem 0;
+    }
+  }
+
+  .InfoItem {
+    font-size: 1rem;
+  }
+
+  /* FONDO PRINCIPAL */
+  .FondoPrincipal {
+    background-position: center;
+    background-size: cover;
+  }
+
+  /* MAIN */
+  .TituloPrincipal {
+    font-size: 1.8rem;
+    margin-top: 1rem;
+  }
+
+  /* GALERÍA */
+  .GaleriaTrabajos {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .TrabajoImg {
+    height: 220px;
+  }
+
+  .BtnTurno {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  /* FOOTER */
+  .FooterLogo {
+    width: 4rem;
+  }
+}
+
+
+/* Nosotros / Contacto - Responsive */
+@media (max-width: 768px) {
+
+  .ContactoBackground {
+    padding: 4rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .enviado {
+    h1 {
+      font-size: 3rem;
+      padding: 1.5rem 0 0;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      padding: 0.5rem 0 1rem;
+      text-align: center;
+    }
+
+    p {
+      font-size: 1rem;
+      padding: 0 1rem 2rem;
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+
+  .ContactoBackground {
+    padding: 3rem 1rem;
+  }
+
+  .enviado {
+    h1 {
+      font-size: 2.4rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+    }
+
+    p {
+      font-size: 0.95rem;
+    }
+  }
+}

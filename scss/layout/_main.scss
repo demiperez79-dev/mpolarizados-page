@@ -1,0 +1,53 @@
+/* MAIN PRINCIPAL */
+
+.ContenidoPrincipal {
+  text-align: center;
+}
+
+.TituloPrincipal {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: rgb(47, 238, 111);
+}
+
+/* GALERÍA */
+
+.GaleriaTrabajos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
+  gap: 1rem;
+
+  h3 {
+    font-size: 2rem;
+    color: rgb(47, 238, 111);
+    font-family: "Science Gothic", sans-serif;
+  }
+
+  h4 {
+    font-size: 1rem;
+    color: antiquewhite;
+  }
+}
+
+.TrabajoCard {
+  width: 100%;
+  max-width: 25rem;
+}
+
+.TrabajoImg {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.BtnTurno {
+  background: rgb(106, 238, 79);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  color: white;
+  cursor: pointer;
+}

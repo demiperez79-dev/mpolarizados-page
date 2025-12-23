@@ -1,0 +1,12 @@
+{
+  "name": "mpolarizados-page",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "sass:build": "sass scss/styles.scss css/styles.css --no-source-map",
+    "sass:watch": "sass --watch scss/styles.scss:css/styles.css"
+  },
+  "devDependencies": {
+    "sass": "^1.97.0"
+  }
+}
