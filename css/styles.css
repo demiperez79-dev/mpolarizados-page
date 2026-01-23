@@ -62,9 +62,7 @@ ul { list-style: none; }
 .InfoItem {
   font-size: 1.3rem;
   margin: 0.5rem 0;
-  font-family: 'Lucida Sans', 'Lucida Sans Regular',
-               'Lucida Grande', 'Lucida Sans Unicode',
-               Geneva, Verdana, sans-serif;
+  font-family: 'Bebas Neue', sans-serif;
 }
 
 /* MENSAJE ENVIADO */
@@ -136,13 +134,20 @@ ul { list-style: none; }
 .TrabajoCard {
   width: 100%;
   max-width: 25rem;
+  overflow: hidden; /* evita que empuje */
 }
 
 .TrabajoImg {
-  width: 100%;
-  height: 300px;
+  width: 90%;
+  display: block;
+  margin: 0 auto; /* centra la imagen */
   object-fit: cover;
   border-radius: 10px;
+  transition: width 300ms ease;
+}
+
+.TrabajoImg:hover {
+  width: 100%;
 }
 
 .BtnTurno {
@@ -153,6 +158,20 @@ ul { list-style: none; }
   margin-top: 1rem;
   color: white;
   cursor: pointer;
+  border-radius: 45px;
+  transition: 500ms;
+}
+.BtnTurno:hover {
+  background: rgb(106, 238, 79);
+  border: none;
+  padding: 1.5rem 2.5rem;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  color: white;
+  cursor: pointer;
+  border-radius: 45px;
+  transition: 1000ms;
+  
 }
 
 /* FOOTER */
